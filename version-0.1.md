@@ -1,4 +1,4 @@
-# BattleQuiz
+# Fobi
 ## Introducción
 
 Fobi es un proyecto integrador basado en la famosa aplicación llamada Snapchat. Consiste en compartir fotos y vídeos con tus amigos pudiendo verse solo una vez con un máximo de tiempo de 10 segundos.
