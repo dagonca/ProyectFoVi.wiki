@@ -36,7 +36,40 @@ Se ha usado la fuente gratuita Sensei-Medium.
 
 ## Paleta
 
-Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores se usan diferentes tonalidades para representar sombreados. 
+Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores se usan diferentes tonalidades para representar sombreados. ![](https://github.com/dagonca/ProyectFoVi/blob/master/palette.png)
 ## Mock Ups
 
-Pantalla de carga con ProgressBar para establecer conexion con BBDD y recuperar los datos necesarios 
+* Pantalla de Log in.
+
+![](https://github.com/dagonca/ProyectFoVi/blob/master/login.PNG)
+* Pantalla de Sing up.
+* Pantalla de archivos.
+
+![](https://github.com/dagonca/ProyectFoVi/blob/master/archivos.PNG)
+* Pantalla de Amigos.
+
+![](https://github.com/dagonca/ProyectFoVi/blob/master/amigos.PNG)
+* Pantalla de Seleccion de archivo.
+
+![](https://github.com/dagonca/ProyectFoVi/blob/master/archivoseleccionado.PNG)
+* Pantalla de Buscar Amigos.
+
+![](https://github.com/dagonca/ProyectFoVi/blob/master/buscaramigos.PNG)
+* Pantalla de Elegir medio.
+
+![](https://github.com/dagonca/ProyectFoVi/blob/master/elegirmedio.PNG)
+* Pantalla de Hacer foto.
+
+![](https://github.com/dagonca/ProyectFoVi/blob/master/hacerfoto.PNG)
+* Pantalla de Hacer vídeo.
+
+![](https://github.com/dagonca/ProyectFoVi/blob/master/hacervideo.PNG)
+* Pantalla de Elegir foto o vídeo.
+
+![](https://github.com/dagonca/ProyectFoVi/blob/master/galeria.PNG)
+
+
+# Mecánica de la aplicación.
+
+La aplicacion consiste en buscar a tus amigos en la base de datos. Una vez los tienes agregados te permite mandarles fotos o videos. Podras ver todo tu contenido recibido por parte de tus amigos, una vez abras el archivo tendras 10 segundo para visualizarlo luego se eliminara para siempre.La aplicacion te permite enviar archivos grabados en el momento o almacenados en tu galeria.
+
