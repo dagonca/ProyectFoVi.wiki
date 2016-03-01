@@ -6,18 +6,18 @@ Fobi es un proyecto integrador basado en la famosa aplicación llamada Snapchat.
 ## Requisitos
 
 Sistema Operativo: Android
-SDK Minima: API 21, Android 5.0.x (Lollipop)
-Compilación con JDK 1.8.0_45
-Dispositivos: Smartphones y Tablet
+* SDK Minima: API 21, Android 5.0.x (Lollipop)
+* Compilación con JDK 1.8.0_45
+* Dispositivos: Smartphones y Tablet
 ## Permisos
 
-Identidad
-Acceso completo a red
-Ver conexiones de red
-Escribir/Leer en memoria externa
-Usar cuentas del dispositivo
-Crear cuentas y establecer contraseñas
-Virtualización y Pruebas
+* Identidad
+* Acceso completo a red
+* Ver conexiones de red
+* Escribir/Leer en memoria externa
+* Usar cuentas del dispositivo
+* Crear cuentas y establecer contraseñas
+* Virtualización y Pruebas
 
 Para llevar a cabo las pruebas y poder testear el juego vamos a usar varios dispositivos
 
