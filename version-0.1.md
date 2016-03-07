@@ -5,7 +5,7 @@
 # **FoBi**
 ## Introducción
 
-FoBi es un proyecto integrador desarrollado por alumnos de 2º de DAM de la Universidad Europea de Madrid, que está basado en una aplicación de envió y recepción de archivos de foto y vídeo para compartir con tus amigos. La característica principal es que estos archivos pueden ser visualizados por un tiempo limitado de 10 segundos, después de los cuáles son eliminados de la aplicación.
+FoBi es un proyecto integrador desarrollado por alumnos de 2º de DAM de la Universidad Europea de Madrid, que está basado en una aplicación de envió y recepción de archivos multimedia para compartir con amigos. La característica principal es que estos archivos pueden ser visualizados por un tiempo limitado de 10 segundos, después de los cuáles son eliminados de la aplicación.
 
 ## Requisitos
 
