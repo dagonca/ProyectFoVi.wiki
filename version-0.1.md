@@ -11,6 +11,7 @@ Sistema Operativo: Android
 * SDK Minima: API 21, Android 1.5 (Lollipop)
 * Compilación con JDK 1.8.0_45
 * Dispositivos: Smartphones y Tablet
+
 ## Permisos
 
 * Identidad
@@ -24,11 +25,11 @@ Sistema Operativo: Android
 
 Para llevar a cabo las pruebas y poder testear la aplicación se han usado varios dispositivos.
 
-## Físicos
+# Físicos
 
 Moviles: Samsumg Galaxy S4
 
-## Virtuales
+# Virtuales
 
 Moviles: Google Nexus 5
 
