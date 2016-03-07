@@ -25,7 +25,7 @@ Sistema Operativo: Android
 
 Para llevar a cabo las pruebas y poder testear la aplicación se han usado varios dispositivos.
 
-# Físicos
+#Físicos
 
 Moviles: Samsumg Galaxy S4
 
