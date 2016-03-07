@@ -54,9 +54,9 @@ Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores 
 * Pantalla de Amigos.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/amigos.PNG)
-* Pantalla de Seleccion de archivo.
+* Pantalla de Visor de archivo.
 
-![](https://github.com/dagonca/ProyectFoVi/blob/master/archivoseleccionado.PNG)
+![](https://github.com/dagonca/ProyectFoVi/blob/master/destruirarchivo.PNG)
 * Pantalla de Buscar Amigos.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/buscaramigos.PNG)
