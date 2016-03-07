@@ -1,4 +1,6 @@
-### Fecha de entrega: 15/01/2016
+## Fecha de entrega: 15/01/2016
+
+### Tareas realizadas
 
 * Añadir la pantalla para añadir amigos
 * Configurar una consulta para usuarios
