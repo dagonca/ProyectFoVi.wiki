@@ -1,4 +1,4 @@
-![](https://github.com/dagonca/ProyectFoVi/blob/master/fobilogosplash.png)
+# ![](https://github.com/dagonca/ProyectFoVi/blob/master/fobilogosplash.png)
 
 # **FoBi**
 ## Introducción
@@ -47,6 +47,7 @@ Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores 
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/login.PNG)
 * Pantalla de Sing up.
+
 * Pantalla de archivos.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/archivos.PNG)
