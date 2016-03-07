@@ -33,14 +33,15 @@ Moviles: Samsumg Galaxy S4
 
 Moviles: Google Nexus 5
 
-## Fuente
+## Diseño
+### Fuente
 
 Se ha utilizado la fuente Sensei-Medium.
 
-## Paleta
+### Paleta
 
 Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores se usan diferentes tonalidades para representar sombreados. ![](https://github.com/dagonca/ProyectFoVi/blob/master/palette.png)
-## Mock Ups
+### Mock Ups
 
 * Pantalla de Log in.
 
