@@ -1,4 +1,4 @@
 ### Fecha de entrega: 
-* Configurar del proyecto
+* Configurar el proyecto
 * Añadir la pantalla de logueo
 * Añadir la pantalla de registro
