@@ -57,22 +57,22 @@ Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores 
 * Pantalla de Amigos.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/amigos.PNG)
-* Pantalla de Visor de archivo.
+* Pantalla de Visor de Imagenes.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/destruirarchivo.PNG)
-* Pantalla de Buscar Amigos.
+* Pantalla de Agregar Amigos.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/buscaramigos.PNG)
-* Pantalla de Elegir medio.
+* Pantalla de Opciones.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/elegirmedio.PNG)
-* Pantalla de Hacer foto.
+* Pantalla de Captura foto.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/hacerfoto.PNG)
-* Pantalla de Hacer vídeo.
+* Pantalla de Captura Vídeo.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/hacervideo.PNG)
-* Pantalla de Elegir foto o vídeo.
+* Pantalla Galeria.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/galeria.PNG)
 
