@@ -1,4 +1,6 @@
-### Fecha de entrega: 20/01/2016
+## Fecha de entrega: 20/01/2016
+
+### Tareas realizadas
 
 * Añadir botón de cámara en el Action Bar
 * Presentar lista de opciones en una ventana de diálogo
