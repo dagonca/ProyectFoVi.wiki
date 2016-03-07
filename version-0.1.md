@@ -5,7 +5,7 @@
 # **FoBi**
 ## Introducción
 
-FoBi es un proyecto integrador basado en la famosa aplicación llamada Snapchat. Consiste en compartir fotos y vídeos con tus amigos pudiendo verse solo una vez con un máximo de tiempo de 10 segundos.
+FoBi es un proyecto integrador desarrollado por alumnos de 2º de DAM de la Universidad Europea de Madrid, que está basado en una aplicación de envió y recepción de archivos de foto y vídeo para compartir con tus amigos. La característica principal es que estos archivos pueden ser visualizados por un tiempo limitado de 10 segundos, después de los cuáles son eliminados de la aplicación.
 
 ## Requisitos
 
@@ -79,4 +79,4 @@ Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores 
 
 # Mecánica de la aplicación.
 
-La aplicación consiste en buscar a tus amigos en la base de datos. Una vez los tienes agregados te permite mandarles fotos o vídeos. Podrás ver todo tu contenido recibido por parte de tus amigos, una vez abras el archivo tendrás 10 segundo para visualizarlo luego se eliminara para siempre.La aplicación te permite enviar archivos grabados en el momento o almacenados en tu galería.
+Con esta aplicación, el usuario puede agregar amigos que se hayan registrados previamente en la misma. A través de la cámara del dispositivo, se pueden realizar capturas de foto y vídeo, que pueden ser enviadas directamente a los amigos seleccionados.También se pueden enviar archivos almacenados en la galería de imágenes del dispositivo. A través de la pantalla de recepción de mensajes, el usuario podrá comprobar los archivos pendientes junto con el nombre de la persona que los envió y la fecha en que fueron recibidos. Una vez que se ha seleccionado un archivo, este será eliminado de la aplicación transcurridos 10 segundos desde el inicio de la visualización.
