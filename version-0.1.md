@@ -1,9 +1,11 @@
+
+***
 # ![](https://github.com/dagonca/ProyectFoVi/blob/master/fobilogosplash.png)
 
 # **FoBi**
 ## Introducción
 
-Fobi es un proyecto integrador basado en la famosa aplicación llamada Snapchat. Consiste en compartir fotos y vídeos con tus amigos pudiendo verse solo una vez con un máximo de tiempo de 10 segundos.
+FoBi es un proyecto integrador basado en la famosa aplicación llamada Snapchat. Consiste en compartir fotos y vídeos con tus amigos pudiendo verse solo una vez con un máximo de tiempo de 10 segundos.
 
 ## Requisitos
 
@@ -48,6 +50,7 @@ Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/login.PNG)
 * Pantalla de Sing up.
 
+![](https://github.com/dagonca/ProyectFoVi/blob/master/singup.PNG)
 * Pantalla de archivos.
 
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/archivos.PNG)
@@ -76,4 +79,4 @@ Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores 
 
 # Mecánica de la aplicación.
 
-La aplicacion consiste en buscar a tus amigos en la base de datos. Una vez los tienes agregados te permite mandarles fotos o videos. Podras ver todo tu contenido recibido por parte de tus amigos, una vez abras el archivo tendras 10 segundo para visualizarlo luego se eliminara para siempre.La aplicacion te permite enviar archivos grabados en el momento o almacenados en tu galeria.
+La aplicación consiste en buscar a tus amigos en la base de datos. Una vez los tienes agregados te permite mandarles fotos o vídeos. Podrás ver todo tu contenido recibido por parte de tus amigos, una vez abras el archivo tendrás 10 segundo para visualizarlo luego se eliminara para siempre.La aplicación te permite enviar archivos grabados en el momento o almacenados en tu galería.
