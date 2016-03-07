@@ -1,4 +1,6 @@
-### Fecha de entrega: 29/01/2016
+## Fecha de entrega: 29/01/2016
+
+### Tareas realizadas
 
 * Obtener mensajes
 * Mostrar imágenes con Picasso
