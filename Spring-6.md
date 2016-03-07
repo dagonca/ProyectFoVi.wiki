@@ -1,4 +1,6 @@
-### Fecha de entrega: 26/01/2016
+## Fecha de entrega: 26/01/2016
+
+### Tareas realizadas
 
 * Seleccionar destinatarios
 * Añadir el botón "Enviar"
