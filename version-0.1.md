@@ -1,6 +1,6 @@
 ![](https://github.com/dagonca/ProyectFoVi/blob/master/fobilogosplash.png)
 
-# **Fobi**
+# **FoBi**
 ## Introducción
 
 Fobi es un proyecto integrador basado en la famosa aplicación llamada Snapchat. Consiste en compartir fotos y vídeos con tus amigos pudiendo verse solo una vez con un máximo de tiempo de 10 segundos.
@@ -25,7 +25,7 @@ Sistema Operativo: Android
 
 Para llevar a cabo las pruebas y poder testear la aplicación se han usado varios dispositivos.
 
-#Físicos
+# Físicos
 
 Moviles: Samsumg Galaxy S4
 
