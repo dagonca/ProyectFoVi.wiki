@@ -10,7 +10,7 @@ FoBi es un proyecto integrador desarrollado por alumnos de 2º de DAM de la Univ
 ## Requisitos
 
 Sistema Operativo: Android
-* SDK Minima: API 21, Android 1.5 (Lollipop)
+* SDK Minima: API 21, Android 5.1.x (Lollipop)
 * Compilación con JDK 1.8.0_45
 * Dispositivos: Smartphones y Tablet
 
